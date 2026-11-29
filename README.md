@@ -1,7 +1,9 @@
 # Bruno Arriola | Civil Engineering Technology Student & CAD Drafter
 
-![Location](https://img.shields.io/badge/Location-Windsor%2C%20ON-red?style=flat-square&logo=googlemaps)
-![Software](https://img.shields.io/badge/Software-AutoCAD%20%7C%20Revit-blue?style=flat-square&logo=autodesk)
+![Location](https://img.shields.io/badge/Location-Windsor%2C%20ON-crimson)
+![CAD](https://img.shields.io/badge/CAD%20%26%20BIM-AutoCAD%20%7C%20Civil%203D%20%7C%20Revit-0078D4)
+![Tools](https://img.shields.io/badge/Estimation-Excel%20%7C%20OBC-217346)
+![Availability](https://img.shields.io/badge/Availability-Part--Time%20Jan--Apr%202027-2e7d32)
 
 ---
 
@@ -12,10 +14,9 @@ Final-year Civil Engineering Technology student at St. Clair College (3.82 GPA, 
 
 ## 🛠️ Technical Capabilities & Focus Areas
 * **Architectural and Structural Drafting:** 2D construction sets including site plans, floor plans, reflected ceiling plans, foundation plans, and building cross-sections compliant with the **Ontario Building Code (OBC)**.
-* **Wood Framing Structures:** Modeling, layout, and precise **material takeoff** for residential and light commercial projects.
-* **As-Built Updates & Redlines:** Quick processing of structural and architectural **changes measured on-site** into finalized digital blueprints.
-* **Estimation and Takeoffs:** **Price and quantity estimating**, area and volume takeoffs in Microsoft Excel with clear organization.
-
+* **Wood Framing and Structural Detailing:** Framing layouts, wall elevations, structural sizing, and detailing for residential and light commercial structures.
+* **Redlines and As-Built Documentation:** Accurate incorporation of engineering markups, field measurements, and revision control into finalized CAD sheets.
+* **Estimation and Takeoffs:** Structured material take-offs, area/volume calculations, and cost spreadsheets in Microsoft Excel.
 ---
 
 ## 📄 Curriculum Vitae
