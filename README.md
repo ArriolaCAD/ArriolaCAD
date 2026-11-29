@@ -21,9 +21,7 @@ Final-year Civil Engineering Technology student at St. Clair College (3.82 GPA, 
 
 ## 📄 Curriculum Vitae
 
-* 📂 **[Click here to view my CV in PDF](https://github.com/user-attachments/files/35584975/Bruno.Arriola.-.CV.pdf)
-
-**
+* 📂 **[Click here to view my CV in PDF](https://github.com/user-attachments/files/35584975/Bruno.Arriola.-.CV.pdf)**
 
 ---
 
