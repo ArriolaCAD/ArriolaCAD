@@ -41,4 +41,4 @@ Open to **Part-Time Junior CAD Drafter / Civil Engineering Technician** opportun
 
 * 📧 **Email:** arriolacad.design@gmail.com
 * 💬 **Phone:** (437) 607 8590
-* 🔗 **LinkedIn:** [linkedin.com/in/bruno-sebastian-arriola-bernal-a01387350]
+* 🔗 **LinkedIn:** [Click Here](linkedin.com/in/bruno-sebastian-arriola-bernal-a01387350)
