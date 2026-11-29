@@ -1,4 +1,4 @@
-# Bruno Arriola | CAD Drafting & Structural Estimating Specialist
+# Bruno Arriola | Civil Engineering Technology Student & CAD Drafter
 
 ![Location](https://img.shields.io/badge/Location-Windsor%2C%20ON-red?style=flat-square&logo=googlemaps)
 ![Software](https://img.shields.io/badge/Software-AutoCAD%20%7C%20Revit-blue?style=flat-square&logo=autodesk)
@@ -6,12 +6,12 @@
 ---
 
 ## 🏗️ About Me & Professional Profile
-I specialize in providing **drafting solutions**, **plan optimization**, and **structural project development** (such as **Wood Framing**), for contractors and construction companies. My goal is to transform ideas and sketches into flawless, technical documentation.
+Final-year Civil Engineering Technology student at St. Clair College (3.82 GPA, graduating April 2027) focused on architectural/structural CAD drafting, OBC-compliant construction documentation, and quantity estimation. Experienced in producing clean floor plans, wood framing layouts, building sections, and material take-offs using AutoCAD, Civil 3D, Revit, and Excel. Seeking a part-time drafting/engineering technician role (Jan–Apr 2027) with transition to full-time upon graduation.
 
 ---
 
-## 🛠️ Core Services
-* **CAD Design & Drafting:** Creation and editing of **architectural blueprints** and **technical drawings**.
+## 🛠️ Technical Capabilities & Focus Areas
+* **Architectural and Structural Drafting:** 2D construction sets including site plans, floor plans, reflected ceiling plans, foundation plans, and building cross-sections compliant with the **Ontario Building Code (OBC)**.
 * **Wood Framing Structures:** Modeling, layout, and precise **material takeoff** for residential and light commercial projects.
 * **As-Built Updates & Redlines:** Quick processing of structural and architectural **changes measured on-site** into finalized digital blueprints.
 * **Estimation and Takeoffs:** **Price and quantity estimating**, area and volume takeoffs in Microsoft Excel with clear organization.
