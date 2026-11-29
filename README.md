@@ -36,8 +36,9 @@ Final-year Civil Engineering Technology student at St. Clair College (3.82 GPA, 
 
 ---
 
-## 📞 Let's Work Together!
-If you have a project in mind, need backup drafting support, or are looking for an independent technical collaborator, feel free to reach out:
+## 📞 Contact & Availability
+Open to **Part-Time Junior CAD Drafter / Civil Engineering Technician** opportunities from **January to April 2027** and **Full-Time** roles starting **May/June 2027** in Windsor–Essex[cite: 3].
 
 * 📧 **Email:** arriolacad.design@gmail.com
 * 💬 **Phone:** (437) 607 8590
+* 🔗 **LinkedIn:** [PEGA_AQUI_TU_ENLACE_DE_LINKEDIN]
