@@ -32,7 +32,7 @@ Final-year Civil Engineering Technology student at St. Clair College (3.82 GPA, 
 | :---: | :---: |
 | | [![Technical Drafting](https://via.placeholder.com/320x190?text=Technical+Drafting+%26+CAD)](./Technical-Drafting-%26-General-CAD.md) | [![Wood Framing](https://via.placeholder.com/320x190?text=Wood+Framing+%26+Structures)](./Wood-Framing-%26-Structures.md) |
 | **Technical Drafting & CAD**<br>Plans, sections & OBC-aligned sheets[cite: 3, 5] | **Wood Framing & Structural**<br>Framing layouts, elevations & take-offs[cite: 3, 4, 5] |
-| [View Folder 📐]([PEGA_AQUI_EL_ENLACE_A_TU_CARPETA_CAD]) | [View Folder 🪵]([PEGA_AQUI_EL_ENLACE_A_TU_CARPETA_FRAMING]) |
+| [View Folder 📐](./Technical-Drafting-%26-General-CAD.md) | [View Folder 🪵](./Wood-Framing-%26-Structures.md) |
 
 ---
 
