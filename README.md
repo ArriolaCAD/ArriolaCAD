@@ -20,17 +20,19 @@ Final-year Civil Engineering Technology student at St. Clair College (3.82 GPA, 
 ---
 
 ## 📄 Curriculum Vitae
-Would you like to learn more about my background, software skills, and experience?
+
 * 📂 **[Click here to view my CV in PDF](https://github.com/user-attachments/files/28609189/Bruno.Arriola.-.CV.pdf)**
 
 ---
 
 ## 💼 Project Portfolio
-*My work is organized to make navigation easy for you. Explore the folders by clicking on the links:*
+*Browse my technical drawings and structural/drafting samples (exported in PDF for quick viewing):*
 
-| Technical Drafting & General CAD | Wood Framing & Structures |
+| Technical Drafting & General CAD | Wood Framing & Structural |
 | :---: | :---: |
-| <img src="./images/Thumbnail%20Floor%20Plan.png" width="160" alt="CAD Portfolio"><br><br>**Technical Drafting & General CAD**<br>_2D/3D technical drawings and structural modeling_<br><br>[**View Folder 📐**](./Technical-Drafting-%26-General-CAD.md) | <img src="./images/Thumbnail%20Found.%20Details.png" width="160" alt="Framing Portfolio"><br><br>**Wood Framing & Structural**<br>_OBC - compliant wood layouts_<br><br>[**View Folder 🪵**](./Wood-Framing-%26-Structures.md)
+| | [![Technical Drafting](https://via.placeholder.com/320x190?text=Technical+Drafting+%26+CAD)](./Technical-Drafting-%26-General-CAD.md) | [![Wood Framing](https://via.placeholder.com/320x190?text=Wood+Framing+%26+Structures)](./Wood-Framing-%26-Structures.md) |
+| **Technical Drafting & CAD**<br>Plans, sections & OBC-aligned sheets[cite: 3, 5] | **Wood Framing & Structural**<br>Framing layouts, elevations & take-offs[cite: 3, 4, 5] |
+| [View Folder 📐]([PEGA_AQUI_EL_ENLACE_A_TU_CARPETA_CAD]) | [View Folder 🪵]([PEGA_AQUI_EL_ENLACE_A_TU_CARPETA_FRAMING]) |
 
 ---
 
