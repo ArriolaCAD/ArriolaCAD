@@ -1,3 +1,4 @@
+[Bruno Arriola - CV.pdf](https://github.com/user-attachments/files/35584948/Bruno.Arriola.-.CV.pdf)
 # Bruno Arriola | Civil Engineering Technology Student & CAD Drafter
 
 ![Location](https://img.shields.io/badge/Location-Windsor%2C%20ON-crimson)
@@ -21,7 +22,9 @@ Final-year Civil Engineering Technology student at St. Clair College (3.82 GPA, 
 
 ## 📄 Curriculum Vitae
 
-* 📂 **[Click here to view my CV in PDF](https://github.com/user-attachments/files/28609189/Bruno.Arriola.-.CV.pdf)**
+* 📂 **[Click here to view my CV in PDF](https://github.com/user-attachments/files/35584975/Bruno.Arriola.-.CV.pdf)
+
+**
 
 ---
 
@@ -41,4 +44,5 @@ Open to **Part-Time Junior CAD Drafter / Civil Engineering Technician** opportun
 
 * 📧 **Email:** arriolacad.design@gmail.com
 * 💬 **Phone:** (437) 607 8590
-* 🔗 **LinkedIn:** [Click Here](linkedin.com/in/bruno-sebastian-arriola-bernal-a01387350)
+* 🔗 **LinkedIn:** [Click Here](https://www.linkedin.com/in/bruno-sebastian-arriola-bernal-a01387350)
+
