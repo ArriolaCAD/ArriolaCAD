@@ -1,4 +1,3 @@
-[Bruno Arriola - CV.pdf](https://github.com/user-attachments/files/35584948/Bruno.Arriola.-.CV.pdf)
 # Bruno Arriola | Civil Engineering Technology Student & CAD Drafter
 
 ![Location](https://img.shields.io/badge/Location-Windsor%2C%20ON-crimson)
