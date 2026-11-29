@@ -2,7 +2,6 @@
 
 ![Location](https://img.shields.io/badge/Location-Windsor%2C%20ON-red?style=flat-square&logo=googlemaps)
 ![Software](https://img.shields.io/badge/Software-AutoCAD%20%7C%20Revit-blue?style=flat-square&logo=autodesk)
-![Status](https://img.shields.io/badge/Availability-Full--Time%20%2F%20Freelance-brightgreen?style=flat-square)
 
 ---
 
